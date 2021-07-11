@@ -13,6 +13,8 @@
 
 [「接触確認アプリ及び関連システム仕様書」に対する プライバシー及びセキュリティ上の評価及びシステム運用上の留意事項.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797612/default.pdf)
 
+[検疫所について.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797649/default.pdf)
+
 [ソフトウェア開発見積りの基本的な考え方.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797635/default.pdf)
 
 [政府機関等の情報セキュリティ対策のための統一規範.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797626/default.pdf)
