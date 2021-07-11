@@ -16,3 +16,5 @@
 [ソフトウェア開発見積りの基本的な考え方.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797635/default.pdf)
 
 [政府機関等の情報セキュリティ対策のための統一規範.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797626/default.pdf)
+
+[ソフトウェア開発データ白書2018-2019.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797637/2018-2019.pdf)
