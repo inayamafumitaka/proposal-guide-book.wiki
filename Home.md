@@ -10,3 +10,5 @@
 [接触確認アプリ及び関連システム仕様書.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797602/default.pdf)
 
 [情報セキュリティポリシーに関する ガイドライン.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797604/default.pdf)
+
+[「接触確認アプリ及び関連システム仕様書」に対する プライバシー及びセキュリティ上の評価及びシステム運用上の留意事項.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797612/default.pdf)
