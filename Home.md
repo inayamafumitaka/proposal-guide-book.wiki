@@ -15,6 +15,8 @@
 
 [検疫所について.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797649/default.pdf)
 
+[自治体・医療機関向けの情報一覧（事務連絡等）（新型コロナウイルス感染症）2020年](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00212.html)
+
 [ソフトウェア開発見積りの基本的な考え方.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797635/default.pdf)
 
 [政府機関等の情報セキュリティ対策のための統一規範.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797626/default.pdf)
