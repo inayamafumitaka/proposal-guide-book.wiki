@@ -8,3 +8,5 @@
 [02-接触確認アプリ及び関連システム仕様書 2020年5月26日 新型コロナウイルス感染症対策テックチーム.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6772754/02-.2020.5.26.pdf)
 
 [接触確認アプリ及び関連システム仕様書.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797602/default.pdf)
+
+[情報セキュリティポリシーに関する ガイドライン.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797604/default.pdf)
