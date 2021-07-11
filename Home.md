@@ -17,4 +17,6 @@
 
 [政府機関等の情報セキュリティ対策のための統一規範.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797626/default.pdf)
 
+[政府機関等における 情報システム運用継続計画 ガイドライン ～（第 3 版）～ .pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797646/3.pdf)
+
 [ソフトウェア開発データ白書2018-2019.pdf](https://github.com/inayamafumitaka/proposal-guide-book/files/6797637/2018-2019.pdf)
